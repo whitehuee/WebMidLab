@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 style="text-align: center; background-color: white; padding: 20px; border-radius: 10px; max-width: 100%;"> The Code For My Lab
+    </h1>
+    <hr style="border: 1px solid #333;">
+
+    <nav>
+        <a href="https://google.com" target="_blank"> Google </a>
+        <a href="https://youtube.com" target="_blank"> Youtube </a>
+        <a href="index.html" target="_blank"> Back </a>
+
+    </nav>
+
+    <h3>All the code: </h3>
+    <h4>HTML</h4>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;HTML MidLab&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+
+&lt;!--Remove nav from header to make nav sticky--&gt;
+
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt; Mid Lab Practices &lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;nav&gt;
+        &lt;a href="https://google.com" target="_blank"&gt; Google &lt;/a&gt;
+        &lt;a href="https://youtube.com" target="_blank"&gt; Youtube &lt;/a&gt;
+        &lt;a href="home.html" target="_blank"&gt; Home &lt;/a&gt;
+
+    &lt;/nav&gt;
+    &lt;hr&gt;
+    &lt;main&gt;
+
+        &lt;section&gt;
+            &lt;h2&gt; Image: &lt;/h2&gt;
+            &lt;img src="images/Frieren.jpeg" alt="Wallpaper" width="500"&gt;
+
+            &lt;p&gt;Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda aperiam cupiditate, dolore, optio
+                nulla eligendi quisquam dolorem vitae eaque aliquid numquam voluptate libero hic enim ipsam ut error
+                soluta! Autem?&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;section&gt;
+            &lt;h2&gt;Lists:&lt;/h2&gt;
+            &lt;h4&gt; Unordered List &lt;/h4&gt;
+            &lt;ul&gt;
+                &lt;li&gt; X &lt;/li&gt;
+                &lt;li&gt; Y &lt;/li&gt;
+            &lt;/ul&gt;
+
+            &lt;h4&gt; Ordered List &lt;/h4&gt;
+            &lt;ol type=""&gt;
+                &lt;li&gt; X &lt;/li&gt;
+                &lt;li&gt; Y &lt;/li&gt;
+            &lt;/ol&gt;
+
+        &lt;/section&gt;
+
+        &lt;section&gt;
+            &lt;h2&gt; Table :&lt;/h2&gt;
+            &lt;table&gt;
+                &lt;tr&gt;
+                    &lt;th&gt; X &lt;/th&gt;
+                    &lt;th&gt; Y &lt;/th&gt;
+                    &lt;th&gt; Z &lt;/th&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt; A &lt;/td&gt;
+                    &lt;td&gt; B &lt;/td&gt;
+                    &lt;td&gt; C &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt; D &lt;/td&gt;
+                    &lt;td&gt; E &lt;/td&gt;
+                    &lt;td&gt; F &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/section&gt;
+
+        &lt;section&gt;
+            &lt;article&gt;
+                &lt;h2&gt; Article: &lt;/h2&gt;
+                &lt;p&gt;Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio debitis ea exercitationem odio
+                    minima, mollitia ut esse! Eos consequuntur doloribus amet! Animi quas nam magni
+                    voluptates officia asperiores qui dolores!&lt;/p&gt;
+            &lt;/article&gt;
+        &lt;/section&gt;
+
+        &lt;figure&gt;
+            &lt;img src="images/Frieren.jpeg" alt="same image" width="300"&gt;
+            &lt;figcaption&gt; An image &lt;/figcaption&gt;
+        &lt;/figure&gt;
+
+        &lt;p&gt;Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum, nisi incidunt iusto exercitationem eum,
+            error dolore, odit modi esse qui vel? Expedita cumque fugit possimus mollitia, optio debitis recusandae
+            dolorum!&lt;/p&gt;
+
+        &lt;hr&gt;
+
+        &lt;form action="" method="post"&gt;
+
+            &lt;fieldset&gt;
+
+                &lt;legend&gt; Contact Info &lt;/legend&gt;
+
+                &lt;label for="username"&gt;User Name:&lt;/label&gt;
+                &lt;input type="text" id="username" name="userName" required placeholder="e.g. Israa Hisham"&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="password"&gt; Password: &lt;/label&gt;
+                &lt;input type="password" name="password" id="password" required placeholder="Enter Password"&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="email"&gt; Email: &lt;/label&gt;
+                &lt;input type="email" name="email" id="email" required placeholder="e.g. example@gmail.com"&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="phonenumber"&gt;Phone: &lt;/label&gt;
+                &lt;input type="tel" name="phoneNo" id="phonenumber" required&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="age"&gt;Age: &lt;/label&gt;
+                &lt;input type="number" name="age" id="age" required&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="dob"&gt;Birth Date: &lt;/label&gt;
+                &lt;input type="date" name="dob" id="dob" required&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="color"&gt;Favorite Color: &lt;/label&gt;
+                &lt;input type="color" name="color" id="color"&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="agerange"&gt;Age Picker:&lt;/label&gt;
+                &lt;input type="range" id="agerange"&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="file"&gt;Upload a file: &lt;/label&gt;
+                &lt;input type="file" id="file"&gt;
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="browserList"&gt;Browser: &lt;/label&gt;
+                &lt;input list="browsers" id="browserList"&gt;
+                &lt;datalist id="browsers"&gt;
+                    &lt;option value="chrome"&gt;
+                    &lt;option value="firefox"&gt;
+                    &lt;option value="safari"&gt;
+                &lt;/datalist&gt;
+
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;label for="browser"&gt;Favorite Browser: &lt;/label&gt;
+                &lt;select id="browser"&gt;
+                    &lt;option&gt;Chrome&lt;/option&gt;
+                    &lt;option&gt;FireFox&lt;/option&gt;
+                    &lt;option&gt;Safari&lt;/option&gt;
+                &lt;/select&gt;
+
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;input type="radio" name="gender"&gt; Female
+                &lt;input type="radio" name="gender"&gt; Male
+
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;input type="checkbox"&gt; I agree to the terms
+
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;textarea&gt;&lt;/textarea&gt;
+
+                &lt;br&gt;&lt;br&gt;
+
+                &lt;button type="submit"&gt; Send &lt;/button&gt;
+
+            &lt;/fieldset&gt;
+
+        &lt;/form&gt;
+
+        &lt;hr&gt;
+
+        &lt;div&gt;
+            &lt;h3&gt; Thats a div&lt;/h3&gt;
+            &lt;p&gt;Lorem ipsum dolor sit amet...&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;hr&gt;
+
+        &lt;div class="skills"&gt;
+            &lt;div&gt;HTML&lt;/div&gt;
+            &lt;div&gt;CSS&lt;/div&gt;
+            &lt;div&gt;JAVASCRIPT&lt;/div&gt;
+            &lt;div&gt;PHP&lt;/div&gt;
+            &lt;div&gt;PYTHON&lt;/div&gt;
+            &lt;div&gt;C++&lt;/div&gt;
+            &lt;div&gt;C#&lt;/div&gt;
+            &lt;div&gt;JAVA&lt;/div&gt;
+        &lt;/div&gt;
+
+    &lt;/main&gt;
+
+    &lt;hr&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&copy; My Website 2026 &lt;/p&gt;
+    &lt;/footer&gt;
+
+    &lt;p class="help"&gt;Help!&lt;/p&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+    </pre>
+
+    <hr style="border: 1px solid #333;">
+
+    <h4>CSS</h4>
+    <pre>
+body {
+    text-align: center;
+    background: linear-gradient(to top, rgb(218, 246, 255), rgb(176, 211, 245));
+    background-repeat: no-repeat;
+    color: #333;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin-left: 0px;
+    border: 4px solid white;
+}
+
+nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 5px;
+    flex-wrap: wrap;
+    position: sticky;
+    max-width: 100%;
+    top: 0;
+}
+
+nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    flex-grow: 1;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a:hover {
+    background-color: #333;
+    color: white;
+}
+
+section {
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 30px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+hr {
+    border: 1px solid #333;
+}
+
+ol,
+ul {
+    list-style-type: none;
+}
+
+table {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px;
+    border-collapse: collapse;
+    border: 2px solid #333;
+}
+
+td {
+    border: 2px solid #333;
+}
+
+figure {
+    float: left;
+}
+
+hr {
+    clear: both;
+}
+
+fieldset {
+    border: 2px dashed #333;
+    background-color: white;
+}
+
+input {
+    padding: 5px;
+    border: 1px solid gray;
+}
+
+input:focus {
+    outline: none;
+    /* so its not covered by the browsers outline  */
+    border: 2px dashed gray;
+}
+
+div{
+    border-radius: 10px;
+padding: 20px;
+background-color: white;
+}
+
+.skills {
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+}
+
+.skills div {
+    border-radius: 5px;
+    background-color: lightblue;
+    padding: 10px;
+    flex-grow: 1;
+    margin: 5px;
+}
+
+.help {
+    position: fixed;
+    right:20px;
+    bottom: 0;
+    background-color: rgb(85, 167, 162);
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+button {
+    width: 80px;
+    height: 30px;
+    color: #333;
+    background-color: white;
+}
+
+button:hover{
+    color: white;
+    background-color: #333;
+    border: 2px dashed white;
+}
+
+    </pre>
+</body>
+
+</html>

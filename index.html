@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML MidLab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<!--Remove nav from header to make nav sticky-->
+
+<body>
+    <header>
+        <h1> Mid Lab Practices </h1>
+    </header>
+    <nav>
+        <a href="https://google.com" target="_blank"> Google </a>
+        <a href="https://youtube.com" target="_blank"> Youtube </a>
+        <a href="home.html" target="_blank"> Home </a>
+
+    </nav>
+    <hr>
+    <main>
+
+        <section>
+            <h2> Image: </h2>
+            <img src="Frieren.jpeg" alt="Wallpaper" width="500">
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda aperiam cupiditate, dolore, optio
+                nulla eligendi quisquam dolorem vitae eaque aliquid numquam voluptate libero hic enim ipsam ut error
+                soluta! Autem?</p>
+        </section>
+
+        <section>
+            <h2>Lists:</h2>
+            <h4> Unordered List </h4>
+            <ul>
+                <li> X </li>
+                <li> Y </li>
+            </ul>
+
+            <h4> Ordered List </h4>
+            <ol type="">
+                <li> X </li>
+                <li> Y </li>
+            </ol>
+
+        </section>
+
+        <section>
+            <h2> Table :</h2>
+            <table>
+                <tr>
+                    <th> X </th>
+                    <th> Y </th>
+                    <th> Z </th>
+                </tr>
+                <tr>
+                    <td> A </td>
+                    <td> B </td>
+                    <td> C </td>
+                </tr>
+                <tr>
+                    <td> D </td>
+                    <td> E </td>
+                    <td> F </td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <article>
+                <h2> Article: </h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio debitis ea exercitationem odio
+                    minima, mollitia ut esse! Eos consequuntur doloribus amet! Animi quas nam magni
+                    voluptates officia asperiores qui dolores!</p>
+            </article>
+        </section>
+
+        <figure>
+            <img src="Frieren.jpeg" alt="same image" width=" 300 ">
+            <figcaption> An image </figcaption>
+        </figure>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum, nisi incidunt iusto exercitationem eum,
+            error dolore, odit modi esse qui vel? Expedita cumque fugit possimus mollitia, optio debitis recusandae
+            dolorum!</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum, nisi incidunt iusto exercitationem eum,
+            error dolore, odit modi esse qui vel? Expedita cumque fugit possimus mollitia, optio debitis recusandae
+            dolorum!</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum, nisi incidunt iusto exercitationem eum,
+            error dolore, odit modi esse qui vel? Expedita cumque fugit possimus mollitia, optio debitis recusandae
+            dolorum!</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum, nisi incidunt iusto exercitationem eum,
+            error dolore, odit modi esse qui vel? Expedita cumque fugit possimus mollitia, optio debitis recusandae
+            dolorum!</p>
+        <hr>
+
+        <form action="" method="post">
+
+            <fieldset>
+
+                <legend> Contact Info </legend>
+
+                <label for="username">User Name:</label>
+                <input type="text" id="username" name="userName" required placeholder="e.g. Israa Hisham">
+                <br><br>
+
+                <label for="password"> Password: </label>
+                <input type="password" name="password" id="password" required placeholder="Enter Password">
+                <br><br>
+
+                <label for="email"> Email: </label>
+                <input type="email" name="email" id="email" required placeholder="e.g. example@gmail.com"
+                    aria-describedby="emailHelp">
+                <small id="emailHelp"> emailHelp idk </small>
+                <br><br>
+
+                <label for="phonenumber">Phone: </label>
+                <input type="tel" name="phoneNo" id="phonenumber" required pattern="[0-9]{10}"
+                    placeholder="e.g. 123456789" maxlength="10">
+                <br><br>
+
+                <label for="age">Age: </label>
+                <input type="number" name="age" id="age" required max="100" min="10">
+                <br><br>
+
+                <label for="dob">Birth Date: </label>
+                <input type="date" name="dob" id="dob" required min="2026-05-09">
+                <br><br>
+
+                <label for="color">Favorite Color: </label>
+                <input type="color" name="color" id="color">
+                <br><br>
+
+                <label for="agerange">Age Picker:</label>
+                <input type="range" id="agerange" name="ageRange" min="10" max="100" value="20">
+                <br><br>
+
+                <label for="file">Upload a file: </label>
+                <input type="file" id="file" name="file">
+                <br><br>
+
+                <label for="browserList">Browser: </label>
+                <input list="browsers" name="browser" id="browserList">
+                <datalist id="browsers">
+                    <option value="chrome">
+                    <option value="firefox">
+                    <option value="safari">
+                </datalist>
+                <br><br>
+
+                <label for="browser">Favorite Browser: </label>
+                <select name="browserSelect" id="browser">
+                    <option value="chrome">Chrome </option>
+                    <option value="firefox">FireFox </option>
+                    <option value="safari">Safari </option>
+                </select>
+                <br><br>
+
+                <label for="gender">Gender: </label>
+                <input type="radio" name="gender" id="female">
+                <label for="female">Female</label>
+                <input type="radio" name="gender" id="male">
+                <label for="male">Male</label>
+                <br><br>
+
+                <input type="checkbox" name="agreement" id="agreement" required>
+                <label for="agreement">I agree to the terms and conditions. </label>
+                <br><br>
+
+                <label for="textarea">For Any additional notes:</label>
+                <textarea name="textarea" id="textarea"> </textarea>
+                <br><br>
+
+                <button type="submit"> Send </button>
+            </fieldset>
+
+        </form>
+
+        <hr>
+        <div>
+            <h3> Thats a div</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad id ex blanditiis. Obcaecati exercitationem
+                sequi libero numquam iure porro. Nobis obcaecati iure incidunt magnam culpa quas quo qui quos aperiam.
+            </p>
+        </div>
+        <hr>
+        <div class="skills">
+            <div>
+                HTML
+            </div>
+            <div>
+                CSS
+            </div>
+            <div>
+                JAVASCRIPT
+            </div>
+            <div>
+                PHP
+            </div>
+            <div>
+                PYTHON
+            </div>
+              <div>
+                C++
+            </div>
+            <div>
+                C#
+            </div>
+            <div>
+                JAVA
+            </div>
+        </div>
+    </main>
+
+    <!-- Comment!!!-->
+    <hr>
+    <footer>
+        <p>&copy; My Website 2026 </p>
+    </footer>
+
+    <p class="help">Help!</p>
+</body>
+
+</html>
